@@ -28,7 +28,7 @@ h2 {
   word-wrap: break-word;
 }
 body {
-  background-image: url(../exo-cookbook/images/html.jpg)
+  background-image: url(../exo-cookbook/images/html.jpg);
   background-repeat: no-repeat;
   background-position: center top;
   background-attachment: fixed;
