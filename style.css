@@ -8,7 +8,7 @@
   margin-right: 5em;
   padding-right: 19em;
   padding-bottom: 5em;
-  background-image: url(../exo-cookbook/images/content.jpg);
+  background-image: url(images/content.jpg);
   background-repeat: no-repeat;
   background-position: bottom right;
   background-size: 17em;
@@ -28,7 +28,7 @@ h2 {
   word-wrap: break-word;
 }
 body {
-  background-image: url(../exo-cookbook/images/html.jpg);
+  background-image: url(images/html.jpg);
   background-repeat: no-repeat;
   background-position: center top;
   background-attachment: fixed;
